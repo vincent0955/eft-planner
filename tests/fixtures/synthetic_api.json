@@ -1,0 +1,1055 @@
+{
+ "data": {
+  "tasks": [
+   {
+    "id": "t53374097",
+    "name": "Abandoned Cargo",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Abandoned_Cargo",
+    "minPlayerLevel": 1,
+    "trader": {
+     "name": "Prapor"
+    },
+    "map": {
+     "normalizedName": "customs",
+     "name": "Customs"
+    },
+    "objectives": [
+     {
+      "__typename": "TaskObjectiveBasic",
+      "id": "o11829980",
+      "type": "visit",
+      "description": "Locate the abandoned cargo on Customs",
+      "optional": false,
+      "maps": [
+       {
+        "normalizedName": "customs"
+       }
+      ],
+      "zones": [
+       {
+        "map": {
+         "normalizedName": "customs"
+        },
+        "position": {
+         "x": 310,
+         "y": 0.0,
+         "z": 40
+        }
+       }
+      ],
+      "requiredKeys": null
+     },
+     {
+      "__typename": "TaskObjectiveExtract",
+      "id": "o40755970",
+      "type": "extract",
+      "description": "Survive and extract from Customs",
+      "optional": false,
+      "maps": [
+       {
+        "normalizedName": "customs"
+       }
+      ],
+      "zones": null,
+      "requiredKeys": null
+     }
+    ],
+    "failConditions": []
+   },
+   {
+    "id": "t42003270",
+    "name": "Shipment Tracking",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Shipment_Tracking",
+    "minPlayerLevel": 1,
+    "trader": {
+     "name": "Prapor"
+    },
+    "map": {
+     "normalizedName": "customs",
+     "name": "Customs"
+    },
+    "objectives": [
+     {
+      "__typename": "TaskObjectiveMark",
+      "id": "o87600170",
+      "type": "mark",
+      "description": "Mark the first shipment with an MS2000 Marker on Customs",
+      "optional": false,
+      "maps": [
+       {
+        "normalizedName": "customs"
+       }
+      ],
+      "zones": [
+       {
+        "map": {
+         "normalizedName": "customs"
+        },
+        "position": {
+         "x": 280,
+         "y": 0.0,
+         "z": 70
+        }
+       }
+      ],
+      "requiredKeys": null,
+      "markerItem": {
+       "name": "MS2000 Marker",
+       "shortName": "MS2000"
+      }
+     },
+     {
+      "__typename": "TaskObjectiveMark",
+      "id": "o18470611",
+      "type": "mark",
+      "description": "Mark the second shipment with an MS2000 Marker on Customs",
+      "optional": false,
+      "maps": [
+       {
+        "normalizedName": "customs"
+       }
+      ],
+      "zones": [
+       {
+        "map": {
+         "normalizedName": "customs"
+        },
+        "position": {
+         "x": 335,
+         "y": 0.0,
+         "z": 95
+        }
+       }
+      ],
+      "requiredKeys": null,
+      "markerItem": {
+       "name": "MS2000 Marker",
+       "shortName": "MS2000"
+      }
+     }
+    ],
+    "failConditions": []
+   },
+   {
+    "id": "t26520458",
+    "name": "Private Club",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Private_Club",
+    "minPlayerLevel": 1,
+    "trader": {
+     "name": "Skier"
+    },
+    "map": {
+     "normalizedName": "customs",
+     "name": "Customs"
+    },
+    "objectives": [
+     {
+      "__typename": "TaskObjectiveBasic",
+      "id": "o77507920",
+      "type": "visit",
+      "description": "Locate the private club on Customs",
+      "optional": false,
+      "maps": [
+       {
+        "normalizedName": "customs"
+       }
+      ],
+      "zones": [
+       {
+        "map": {
+         "normalizedName": "customs"
+        },
+        "position": {
+         "x": 255,
+         "y": 0.0,
+         "z": 25
+        }
+       }
+      ],
+      "requiredKeys": [
+       [
+        {
+         "name": "Example club key",
+         "shortName": "Club"
+        }
+       ]
+      ]
+     },
+     {
+      "__typename": "TaskObjectiveItem",
+      "id": "o47842319",
+      "type": "giveItem",
+      "description": "Hand over the found item",
+      "optional": false,
+      "maps": [],
+      "zones": null,
+      "requiredKeys": null
+     }
+    ],
+    "failConditions": []
+   },
+   {
+    "id": "t1619394",
+    "name": "The Courier",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/The_Courier",
+    "minPlayerLevel": 1,
+    "trader": {
+     "name": "Prapor"
+    },
+    "map": {
+     "normalizedName": "customs",
+     "name": "Customs"
+    },
+    "objectives": [
+     {
+      "__typename": "TaskObjectiveQuestItem",
+      "id": "o35563501",
+      "type": "findQuestItem",
+      "description": "Obtain the courier's package on Customs",
+      "optional": false,
+      "maps": [
+       {
+        "normalizedName": "customs"
+       }
+      ],
+      "zones": null,
+      "requiredKeys": null,
+      "possibleLocations": [
+       {
+        "map": {
+         "normalizedName": "customs"
+        },
+        "positions": [
+         {
+          "x": -210,
+          "y": 0,
+          "z": 160
+         },
+         {
+          "x": -230,
+          "y": 0,
+          "z": 140
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "__typename": "TaskObjectiveQuestItem",
+      "id": "o30642565",
+      "type": "giveQuestItem",
+      "description": "Hand over the package",
+      "optional": false,
+      "maps": [],
+      "zones": null,
+      "requiredKeys": null
+     }
+    ],
+    "failConditions": []
+   },
+   {
+    "id": "t82628882",
+    "name": "The Huntsman Path - Trophy",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/The_Huntsman_Path_-_Trophy",
+    "minPlayerLevel": 1,
+    "trader": {
+     "name": "Jaeger"
+    },
+    "map": {
+     "normalizedName": "customs",
+     "name": "Customs"
+    },
+    "objectives": [
+     {
+      "__typename": "TaskObjectiveShoot",
+      "id": "o60104847",
+      "type": "shoot",
+      "description": "Locate and neutralize Reshala on Customs",
+      "optional": false,
+      "maps": [
+       {
+        "normalizedName": "customs"
+       }
+      ],
+      "zones": [
+       {
+        "map": {
+         "normalizedName": "customs"
+        },
+        "position": {
+         "x": -190,
+         "y": 0.0,
+         "z": 120
+        }
+       }
+      ],
+      "requiredKeys": null,
+      "targetNames": [
+       "Reshala"
+      ]
+     },
+     {
+      "__typename": "TaskObjectiveItem",
+      "id": "o72536951",
+      "type": "giveItem",
+      "description": "Hand over Reshala's Golden TT",
+      "optional": false,
+      "maps": [],
+      "zones": null,
+      "requiredKeys": null
+     }
+    ],
+    "failConditions": []
+   },
+   {
+    "id": "t19348132",
+    "name": "The Huntsman Path - Outcasts",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/The_Huntsman_Path_-_Outcasts",
+    "minPlayerLevel": 1,
+    "trader": {
+     "name": "Jaeger"
+    },
+    "map": {
+     "normalizedName": "lighthouse",
+     "name": "Lighthouse"
+    },
+    "objectives": [
+     {
+      "__typename": "TaskObjectiveShoot",
+      "id": "o39902423",
+      "type": "shoot",
+      "description": "Eliminate Rogues on Lighthouse",
+      "optional": false,
+      "maps": [
+       {
+        "normalizedName": "lighthouse"
+       }
+      ],
+      "zones": null,
+      "requiredKeys": null,
+      "targetNames": [
+       "Rogues"
+      ]
+     }
+    ],
+    "failConditions": []
+   },
+   {
+    "id": "t9061697",
+    "name": "The Huntsman Path - Administrator",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/The_Huntsman_Path_-_Administrator",
+    "minPlayerLevel": 1,
+    "trader": {
+     "name": "Jaeger"
+    },
+    "map": {
+     "normalizedName": "lighthouse",
+     "name": "Lighthouse"
+    },
+    "objectives": [
+     {
+      "__typename": "TaskObjectiveUseItem",
+      "id": "o28555779",
+      "type": "useItem",
+      "description": "Launch a yellow signal flare at the train station on Lighthouse",
+      "optional": false,
+      "maps": [
+       {
+        "normalizedName": "lighthouse"
+       }
+      ],
+      "zones": [
+       {
+        "map": {
+         "normalizedName": "lighthouse"
+        },
+        "position": {
+         "x": 100,
+         "y": 0.0,
+         "z": 500
+        }
+       }
+      ],
+      "requiredKeys": null,
+      "useAny": [
+       {
+        "name": "Yellow signal flare",
+        "shortName": "Yellow flare"
+       }
+      ]
+     },
+     {
+      "__typename": "TaskObjectiveShoot",
+      "id": "o61512175",
+      "type": "shoot",
+      "description": "Eliminate any target at the train station territory on Lighthouse",
+      "optional": false,
+      "maps": [
+       {
+        "normalizedName": "lighthouse"
+       }
+      ],
+      "zones": [
+       {
+        "map": {
+         "normalizedName": "lighthouse"
+        },
+        "position": {
+         "x": 95,
+         "y": 0.0,
+         "z": 490
+        }
+       }
+      ],
+      "requiredKeys": null,
+      "targetNames": [
+       "Any"
+      ]
+     }
+    ],
+    "failConditions": []
+   },
+   {
+    "id": "t97110047",
+    "name": "The Huntsman Path - Administrator",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/The_Huntsman_Path_-_Administrator",
+    "minPlayerLevel": 1,
+    "trader": {
+     "name": "Jaeger"
+    },
+    "map": {
+     "normalizedName": "streets-of-tarkov",
+     "name": "Streets-Of-Tarkov"
+    },
+    "objectives": [
+     {
+      "__typename": "TaskObjectiveShoot",
+      "id": "o1700969",
+      "type": "shoot",
+      "description": "Eliminate any target at the Pinewood hotel on Streets of Tarkov",
+      "optional": false,
+      "maps": [
+       {
+        "normalizedName": "streets-of-tarkov"
+       }
+      ],
+      "zones": [
+       {
+        "map": {
+         "normalizedName": "streets-of-tarkov"
+        },
+        "position": {
+         "x": 0,
+         "y": 0.0,
+         "z": 0
+        }
+       }
+      ],
+      "requiredKeys": null,
+      "targetNames": [
+       "Any"
+      ]
+     }
+    ],
+    "failConditions": []
+   },
+   {
+    "id": "t70293427",
+    "name": "Gifts from Tarkov",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Gifts_from_Tarkov",
+    "minPlayerLevel": 1,
+    "trader": {
+     "name": "Peacekeeper"
+    },
+    "map": {
+     "normalizedName": "lighthouse",
+     "name": "Lighthouse"
+    },
+    "objectives": [
+     {
+      "__typename": "TaskObjectiveMark",
+      "id": "o93044330",
+      "type": "mark",
+      "description": "Locate and mark the TerraGroup cargo with an MS2000 Marker on Lighthouse",
+      "optional": false,
+      "maps": [
+       {
+        "normalizedName": "lighthouse"
+       }
+      ],
+      "zones": [
+       {
+        "map": {
+         "normalizedName": "lighthouse"
+        },
+        "position": {
+         "x": 135,
+         "y": 0.0,
+         "z": 470
+        }
+       }
+      ],
+      "requiredKeys": null,
+      "markerItem": {
+       "name": "MS2000 Marker",
+       "shortName": "MS2000"
+      }
+     },
+     {
+      "__typename": "TaskObjectiveShoot",
+      "id": "o63315508",
+      "type": "shoot",
+      "description": "Eliminate any target with an M203 grenade launcher on Lighthouse or Reserve",
+      "optional": false,
+      "maps": [
+       {
+        "normalizedName": "lighthouse"
+       }
+      ],
+      "zones": null,
+      "requiredKeys": null,
+      "targetNames": [
+       "Any"
+      ]
+     }
+    ],
+    "failConditions": []
+   },
+   {
+    "id": "t39973502",
+    "name": "A Familiar Face",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/A_Familiar_Face",
+    "minPlayerLevel": 1,
+    "trader": {
+     "name": "Skier"
+    },
+    "map": {
+     "normalizedName": "lighthouse",
+     "name": "Lighthouse"
+    },
+    "objectives": [
+     {
+      "__typename": "TaskObjectiveExtract",
+      "id": "o66372669",
+      "type": "extract",
+      "description": "Extract from Lighthouse through the Armored Train while wearing a Kirasa-N or NFM THOR CRV body armor",
+      "optional": false,
+      "maps": [
+       {
+        "normalizedName": "lighthouse"
+       }
+      ],
+      "zones": null,
+      "requiredKeys": null
+     }
+    ],
+    "failConditions": []
+   },
+   {
+    "id": "t25120056",
+    "name": "Bullshit",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Bullshit",
+    "minPlayerLevel": 1,
+    "trader": {
+     "name": "Skier"
+    },
+    "map": {
+     "normalizedName": "lighthouse",
+     "name": "Lighthouse"
+    },
+    "objectives": [
+     {
+      "__typename": "TaskObjectiveItem",
+      "id": "o50787555",
+      "type": "plantItem",
+      "description": "Stash an AXMC sniper rifle in the trash bags at the chalet tennis court on Lighthouse",
+      "optional": false,
+      "maps": [
+       {
+        "normalizedName": "lighthouse"
+       }
+      ],
+      "zones": [
+       {
+        "map": {
+         "normalizedName": "lighthouse"
+        },
+        "position": {
+         "x": -60,
+         "y": 0.0,
+         "z": -100
+        }
+       }
+      ],
+      "requiredKeys": null,
+      "items": [
+       {
+        "name": "Accuracy International AXMC .338 LM bolt-action sniper rifle",
+        "shortName": "AXMC"
+       }
+      ]
+     },
+     {
+      "__typename": "TaskObjectiveShoot",
+      "id": "o16926333",
+      "type": "shoot",
+      "description": "You must not kill Rogues or The Goons on Lighthouse while the task is active",
+      "optional": true,
+      "maps": [
+       {
+        "normalizedName": "lighthouse"
+       }
+      ],
+      "zones": null,
+      "requiredKeys": null,
+      "targetNames": [
+       "Rogues",
+       "The Goons"
+      ]
+     },
+     {
+      "__typename": "TaskObjectiveItem",
+      "id": "o85580126",
+      "type": "plantItem",
+      "description": "Stash a Roler Submariner gold wrist watch in the trash bags at the chalet tennis court on Lighthouse",
+      "optional": false,
+      "maps": [
+       {
+        "normalizedName": "lighthouse"
+       }
+      ],
+      "zones": [
+       {
+        "map": {
+         "normalizedName": "lighthouse"
+        },
+        "position": {
+         "x": -60,
+         "y": 0.0,
+         "z": -100
+        }
+       }
+      ],
+      "requiredKeys": null,
+      "items": [
+       {
+        "name": "Roler Submariner gold wrist watch",
+        "shortName": "Roler"
+       }
+      ]
+     },
+     {
+      "__typename": "TaskObjectiveItem",
+      "id": "o77720505",
+      "type": "plantItem",
+      "description": "Stash a Military flash drive in the trash bags at the chalet tennis court on Lighthouse",
+      "optional": false,
+      "maps": [
+       {
+        "normalizedName": "lighthouse"
+       }
+      ],
+      "zones": [
+       {
+        "map": {
+         "normalizedName": "lighthouse"
+        },
+        "position": {
+         "x": -60,
+         "y": 0.0,
+         "z": -100
+        }
+       }
+      ],
+      "requiredKeys": null,
+      "items": [
+       {
+        "name": "Military flash drive",
+        "shortName": "Flash drive"
+       }
+      ]
+     }
+    ],
+    "failConditions": []
+   },
+   {
+    "id": "t16480238",
+    "name": "Stimulating Demand",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Stimulating_Demand",
+    "minPlayerLevel": 1,
+    "trader": {
+     "name": "Skier"
+    },
+    "map": {
+     "normalizedName": "lighthouse",
+     "name": "Lighthouse"
+    },
+    "objectives": [
+     {
+      "__typename": "TaskObjectiveShoot",
+      "id": "o13046462",
+      "type": "shoot",
+      "description": "Eliminate Rogues or The Goons with 7.62x54R caliber weapons on Lighthouse",
+      "optional": false,
+      "maps": [
+       {
+        "normalizedName": "lighthouse"
+       }
+      ],
+      "zones": null,
+      "requiredKeys": null,
+      "targetNames": [
+       "Rogues",
+       "The Goons"
+      ]
+     },
+     {
+      "__typename": "TaskObjectiveQuestItem",
+      "id": "o91382139",
+      "type": "findQuestItem",
+      "description": "Locate and obtain the cargo package at the Rogue chalets on Lighthouse",
+      "optional": false,
+      "maps": [
+       {
+        "normalizedName": "lighthouse"
+       }
+      ],
+      "zones": [
+       {
+        "map": {
+         "normalizedName": "lighthouse"
+        },
+        "position": {
+         "x": -165,
+         "y": 0.0,
+         "z": -340
+        }
+       }
+      ],
+      "requiredKeys": null
+     },
+     {
+      "__typename": "TaskObjectiveQuestItem",
+      "id": "o30642565",
+      "type": "giveQuestItem",
+      "description": "Hand over the package",
+      "optional": false,
+      "maps": [],
+      "zones": null,
+      "requiredKeys": null
+     }
+    ],
+    "failConditions": []
+   },
+   {
+    "id": "t13094050",
+    "name": "Top Secret",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Top_Secret",
+    "minPlayerLevel": 1,
+    "trader": {
+     "name": "Skier"
+    },
+    "map": {
+     "normalizedName": "lighthouse",
+     "name": "Lighthouse"
+    },
+    "objectives": [
+     {
+      "__typename": "TaskObjectiveBasic",
+      "id": "o32269134",
+      "type": "visit",
+      "description": "Locate the radar station commandant's office on Lighthouse",
+      "optional": false,
+      "maps": [
+       {
+        "normalizedName": "lighthouse"
+       }
+      ],
+      "zones": [
+       {
+        "map": {
+         "normalizedName": "lighthouse"
+        },
+        "position": {
+         "x": -350,
+         "y": 0.0,
+         "z": -750
+        }
+       }
+      ],
+      "requiredKeys": [
+       [
+        {
+         "name": "Radar station commandant room key",
+         "shortName": "Radar"
+        }
+       ]
+      ]
+     },
+     {
+      "__typename": "TaskObjectiveQuestItem",
+      "id": "o70997965",
+      "type": "findQuestItem",
+      "description": "Locate and obtain the HDD with archived flight routes inside the room",
+      "optional": false,
+      "maps": [
+       {
+        "normalizedName": "lighthouse"
+       }
+      ],
+      "zones": [
+       {
+        "map": {
+         "normalizedName": "lighthouse"
+        },
+        "position": {
+         "x": -352,
+         "y": 0.0,
+         "z": -748
+        }
+       }
+      ],
+      "requiredKeys": null
+     },
+     {
+      "__typename": "TaskObjectiveQuestItem",
+      "id": "o73101802",
+      "type": "giveQuestItem",
+      "description": "Hand over the drive",
+      "optional": false,
+      "maps": [],
+      "zones": null,
+      "requiredKeys": null
+     }
+    ],
+    "failConditions": []
+   },
+   {
+    "id": "t16380605",
+    "name": "Invasive Therapy",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Invasive_Therapy",
+    "minPlayerLevel": 1,
+    "trader": {
+     "name": "Therapist"
+    },
+    "map": {
+     "normalizedName": "lighthouse",
+     "name": "Lighthouse"
+    },
+    "objectives": [
+     {
+      "__typename": "TaskObjectiveItem",
+      "id": "o8768298",
+      "type": "giveItem",
+      "description": "Hand over 5 found in raid P22 (Product 22) stimulant injectors",
+      "optional": false,
+      "maps": [],
+      "zones": null,
+      "requiredKeys": null
+     },
+     {
+      "__typename": "TaskObjectiveItem",
+      "id": "o82227760",
+      "type": "findItem",
+      "description": "Find 5 P22 (Product 22) stimulant injectors in raid",
+      "optional": true,
+      "maps": [],
+      "zones": null,
+      "requiredKeys": null
+     },
+     {
+      "__typename": "TaskObjectiveItem",
+      "id": "o86980578",
+      "type": "plantItem",
+      "description": "Stash any Obdolbos cocktail injector in the med bay at the upper Rogue chalet on Lighthouse",
+      "optional": false,
+      "maps": [
+       {
+        "normalizedName": "lighthouse"
+       }
+      ],
+      "zones": [
+       {
+        "map": {
+         "normalizedName": "lighthouse"
+        },
+        "position": {
+         "x": -150,
+         "y": 0.0,
+         "z": -355
+        }
+       }
+      ],
+      "requiredKeys": null,
+      "items": [
+       {
+        "name": "Obdolbos cocktail injector",
+        "shortName": "Obdolbos"
+       }
+      ]
+     },
+     {
+      "__typename": "TaskObjectiveItem",
+      "id": "o45824194",
+      "type": "plantItem",
+      "description": "Stash any Obdolbos cocktail injector in the guest hall supplies at the upper Rogue chalet on Lighthouse",
+      "optional": false,
+      "maps": [
+       {
+        "normalizedName": "lighthouse"
+       }
+      ],
+      "zones": [
+       {
+        "map": {
+         "normalizedName": "lighthouse"
+        },
+        "position": {
+         "x": -145,
+         "y": 0.0,
+         "z": -362
+        }
+       }
+      ],
+      "requiredKeys": null,
+      "items": [
+       {
+        "name": "Obdolbos cocktail injector",
+        "shortName": "Obdolbos"
+       }
+      ]
+     },
+     {
+      "__typename": "TaskObjectiveItem",
+      "id": "o58675341",
+      "type": "plantItem",
+      "description": "Stash any Obdolbos cocktail injector in the ammo stockpile at the lower Rogue chalet on Lighthouse",
+      "optional": false,
+      "maps": [
+       {
+        "normalizedName": "lighthouse"
+       }
+      ],
+      "zones": [
+       {
+        "map": {
+         "normalizedName": "lighthouse"
+        },
+        "position": {
+         "x": -185,
+         "y": 0.0,
+         "z": -325
+        }
+       }
+      ],
+      "requiredKeys": null,
+      "items": [
+       {
+        "name": "Obdolbos cocktail injector",
+        "shortName": "Obdolbos"
+       }
+      ]
+     }
+    ],
+    "failConditions": []
+   },
+   {
+    "id": "t11835965",
+    "name": "Counteraction",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Counteraction",
+    "minPlayerLevel": 1,
+    "trader": {
+     "name": "Peacekeeper"
+    },
+    "map": {
+     "normalizedName": "lighthouse",
+     "name": "Lighthouse"
+    },
+    "objectives": [
+     {
+      "__typename": "TaskObjectiveShoot",
+      "id": "o72935696",
+      "type": "shoot",
+      "description": "Eliminate BEAR PMC operatives on Lighthouse, Ground Zero, Reserve, Shoreline, or Streets of Tarkov",
+      "optional": false,
+      "maps": [
+       {
+        "normalizedName": "lighthouse"
+       }
+      ],
+      "zones": null,
+      "requiredKeys": null,
+      "targetNames": [
+       "BEAR PMC"
+      ]
+     }
+    ],
+    "failConditions": []
+   }
+  ],
+  "maps": [
+   {
+    "normalizedName": "customs",
+    "name": "Customs",
+    "extracts": [
+     {
+      "name": "ZB-1011",
+      "faction": "pmc",
+      "position": {
+       "x": 600,
+       "y": 0,
+       "z": -100
+      }
+     },
+     {
+      "name": "Crossroads",
+      "faction": "pmc",
+      "position": {
+       "x": -330,
+       "y": 0,
+       "z": -150
+      }
+     },
+     {
+      "name": "Scav Lands",
+      "faction": "scav",
+      "position": {
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     }
+    ]
+   },
+   {
+    "normalizedName": "lighthouse",
+    "name": "Lighthouse",
+    "extracts": [
+     {
+      "name": "Armored Train",
+      "faction": "shared",
+      "position": {
+       "x": 120,
+       "y": 0,
+       "z": 520
+      }
+     },
+     {
+      "name": "Path to Shoreline",
+      "faction": "pmc",
+      "position": {
+       "x": -300,
+       "y": 0,
+       "z": -900
+      }
+     }
+    ]
+   },
+   {
+    "normalizedName": "streets-of-tarkov",
+    "name": "Streets of Tarkov",
+    "extracts": []
+   }
+  ]
+ }
+}

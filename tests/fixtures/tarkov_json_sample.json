@@ -1,0 +1,1162 @@
+{
+ "tasks": {
+  "tasks": {
+   "t0013": {
+    "id": "t0013",
+    "name": "t0013 name",
+    "trader": "prapor",
+    "map": "56f40101d2720b2a4d8b45d6",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Abandoned_Cargo",
+    "objectives": [
+     {
+      "id": "o0001",
+      "description": "o0001",
+      "type": "mark",
+      "count": 1,
+      "optional": false,
+      "maps": [
+       "56f40101d2720b2a4d8b45d6"
+      ],
+      "zones": [
+       {
+        "id": "z0002",
+        "map": "56f40101d2720b2a4d8b45d6",
+        "position": {
+         "x": -184,
+         "y": 0.0,
+         "z": -133
+        }
+       },
+       {
+        "id": "z0003",
+        "map": "56f40101d2720b2a4d8b45d6",
+        "position": {
+         "x": 148,
+         "y": 0.0,
+         "z": -68
+        }
+       },
+       {
+        "id": "z0004",
+        "map": "56f40101d2720b2a4d8b45d6",
+        "position": {
+         "x": 60,
+         "y": 0.0,
+         "z": -66
+        }
+       },
+       {
+        "id": "z0005",
+        "map": "56f40101d2720b2a4d8b45d6",
+        "position": {
+         "x": 116,
+         "y": 0.0,
+         "z": -38
+        }
+       },
+       {
+        "id": "z0006",
+        "map": "56f40101d2720b2a4d8b45d6",
+        "position": {
+         "x": 103,
+         "y": 0.0,
+         "z": -65
+        }
+       },
+       {
+        "id": "z0007",
+        "map": "56f40101d2720b2a4d8b45d6",
+        "position": {
+         "x": 67,
+         "y": 0.0,
+         "z": -60
+        }
+       },
+       {
+        "id": "z0008",
+        "map": "56f40101d2720b2a4d8b45d6",
+        "position": {
+         "x": 65,
+         "y": 0.0,
+         "z": -48
+        }
+       }
+      ],
+      "markerItem": "5991b51486f77447b112d44f"
+     },
+     {
+      "id": "o0009",
+      "description": "o0009",
+      "type": "visit",
+      "count": 1,
+      "optional": true,
+      "maps": [
+       "56f40101d2720b2a4d8b45d6"
+      ],
+      "zones": [
+       {
+        "id": "z0010",
+        "map": "56f40101d2720b2a4d8b45d6",
+        "position": {
+         "x": 148,
+         "y": 0.0,
+         "z": -68
+        }
+       }
+      ]
+     },
+     {
+      "id": "o0011",
+      "description": "o0011",
+      "type": "visit",
+      "count": 1,
+      "optional": true,
+      "maps": [
+       "56f40101d2720b2a4d8b45d6"
+      ],
+      "zones": [
+       {
+        "id": "z0012",
+        "map": "56f40101d2720b2a4d8b45d6",
+        "position": {
+         "x": -184,
+         "y": 0.0,
+         "z": -133
+        }
+       }
+      ]
+     }
+    ],
+    "failConditions": []
+   },
+   "t0017": {
+    "id": "t0017",
+    "name": "t0017 name",
+    "trader": "prapor",
+    "map": "56f40101d2720b2a4d8b45d6",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Shipment_Tracking",
+    "objectives": [
+     {
+      "id": "o0015",
+      "description": "o0015",
+      "type": "findQuestItem",
+      "count": 1,
+      "optional": false,
+      "maps": [
+       "56f40101d2720b2a4d8b45d6"
+      ],
+      "zones": [],
+      "possibleLocations": [
+       {
+        "map": "56f40101d2720b2a4d8b45d6",
+        "positions": [
+         {
+          "x": 91,
+          "y": 0.0,
+          "z": -55
+         },
+         {
+          "x": 90,
+          "y": 0.0,
+          "z": -58
+         },
+         {
+          "x": 91,
+          "y": 0.0,
+          "z": -56
+         },
+         {
+          "x": 90,
+          "y": 0.0,
+          "z": -60
+         }
+        ]
+       }
+      ],
+      "questItem": "q0014"
+     },
+     {
+      "id": "o0016",
+      "description": "o0016",
+      "type": "giveQuestItem",
+      "count": 1,
+      "optional": false,
+      "maps": [],
+      "zones": []
+     }
+    ],
+    "failConditions": []
+   },
+   "t0021": {
+    "id": "t0021",
+    "name": "t0021 name",
+    "trader": "skier",
+    "map": "56f40101d2720b2a4d8b45d6",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Private_Club",
+    "objectives": [
+     {
+      "id": "o0019",
+      "description": "o0019",
+      "type": "findQuestItem",
+      "count": 1,
+      "optional": false,
+      "maps": [
+       "56f40101d2720b2a4d8b45d6"
+      ],
+      "zones": [],
+      "possibleLocations": [
+       {
+        "map": "56f40101d2720b2a4d8b45d6",
+        "positions": [
+         {
+          "x": 50,
+          "y": 0.0,
+          "z": -58
+         },
+         {
+          "x": 47,
+          "y": 0.0,
+          "z": -58
+         },
+         {
+          "x": 45,
+          "y": 0.0,
+          "z": -58
+         }
+        ]
+       }
+      ],
+      "questItem": "q0018"
+     },
+     {
+      "id": "o0020",
+      "description": "o0020",
+      "type": "giveQuestItem",
+      "count": 1,
+      "optional": false,
+      "maps": [],
+      "zones": []
+     }
+    ],
+    "failConditions": []
+   },
+   "t0025": {
+    "id": "t0025",
+    "name": "t0025 name",
+    "trader": "prapor",
+    "map": "56f40101d2720b2a4d8b45d6",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/The_Courier",
+    "objectives": [
+     {
+      "id": "o0023",
+      "description": "o0023",
+      "type": "plantItem",
+      "count": 1,
+      "optional": false,
+      "maps": [
+       "56f40101d2720b2a4d8b45d6"
+      ],
+      "zones": [
+       {
+        "id": "z0024",
+        "map": "56f40101d2720b2a4d8b45d6",
+        "position": {
+         "x": 425,
+         "y": 0.0,
+         "z": 28
+        }
+       }
+      ],
+      "items": [
+       "i0022"
+      ]
+     }
+    ],
+    "failConditions": []
+   },
+   "t0028": {
+    "id": "t0028",
+    "name": "t0028 name",
+    "trader": "jaeger",
+    "map": "56f40101d2720b2a4d8b45d6",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/The_Huntsman_Path_-_Trophy",
+    "objectives": [
+     {
+      "id": "o0026",
+      "description": "o0026",
+      "type": "shoot",
+      "count": 1,
+      "optional": false,
+      "maps": [
+       "56f40101d2720b2a4d8b45d6"
+      ],
+      "zones": [],
+      "targetNames": [
+       "bossBully"
+      ]
+     },
+     {
+      "id": "o0027",
+      "description": "o0027",
+      "type": "giveItem",
+      "count": 1,
+      "optional": false,
+      "maps": [],
+      "zones": []
+     }
+    ],
+    "failConditions": []
+   },
+   "t0030": {
+    "id": "t0030",
+    "name": "t0030 name",
+    "trader": "jaeger",
+    "map": "5704e4dad2720bb55b8b4567",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/The_Huntsman_Path_-_Outcasts",
+    "objectives": [
+     {
+      "id": "o0029",
+      "description": "o0029",
+      "type": "shoot",
+      "count": 10,
+      "optional": false,
+      "maps": [
+       "5704e4dad2720bb55b8b4567"
+      ],
+      "zones": [],
+      "targetNames": [
+       "bossKnight",
+       "ExUsec",
+       "exUsecFree",
+       "followerBigPipe",
+       "followerBirdEye"
+      ]
+     }
+    ],
+    "failConditions": []
+   },
+   "t0036": {
+    "id": "t0036",
+    "name": "t0036 name",
+    "trader": "jaeger",
+    "map": "5704e4dad2720bb55b8b4567",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/The_Huntsman_Path_-_Administrator",
+    "objectives": [
+     {
+      "id": "o0032",
+      "description": "o0032",
+      "type": "useItem",
+      "count": 1,
+      "optional": false,
+      "maps": [
+       "5704e4dad2720bb55b8b4567"
+      ],
+      "zones": [
+       {
+        "id": "z0033",
+        "map": "5704e4dad2720bb55b8b4567",
+        "position": {
+         "x": -6,
+         "y": 0.0,
+         "z": -872
+        }
+       }
+      ],
+      "useAny": [
+       "i0031"
+      ]
+     },
+     {
+      "id": "o0034",
+      "description": "o0034",
+      "type": "shoot",
+      "count": 6,
+      "optional": false,
+      "maps": [
+       "5704e4dad2720bb55b8b4567"
+      ],
+      "zones": [
+       {
+        "id": "z0035",
+        "map": "5704e4dad2720bb55b8b4567",
+        "position": {
+         "x": -39,
+         "y": 0.0,
+         "z": -863
+        }
+       }
+      ],
+      "targetNames": [
+       "Any"
+      ]
+     }
+    ],
+    "failConditions": []
+   },
+   "t0039": {
+    "id": "t0039",
+    "name": "t0039 name",
+    "trader": "jaeger",
+    "map": "5714dc692459777137212e12",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/The_Huntsman_Path_-_Administrator",
+    "objectives": [
+     {
+      "id": "o0037",
+      "description": "o0037",
+      "type": "shoot",
+      "count": 1,
+      "optional": false,
+      "maps": [
+       "5714dc692459777137212e12"
+      ],
+      "zones": [
+       {
+        "id": "z0038",
+        "map": "5714dc692459777137212e12",
+        "position": {
+         "x": 0,
+         "y": 0.0,
+         "z": 0
+        }
+       }
+      ],
+      "targetNames": [
+       "Any"
+      ]
+     }
+    ],
+    "failConditions": []
+   },
+   "t0043": {
+    "id": "t0043",
+    "name": "t0043 name",
+    "trader": "peacekeeper",
+    "map": "5704e4dad2720bb55b8b4567",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Gifts_from_Tarkov",
+    "objectives": [
+     {
+      "id": "o0040",
+      "description": "o0040",
+      "type": "mark",
+      "count": 1,
+      "optional": false,
+      "maps": [
+       "5704e4dad2720bb55b8b4567"
+      ],
+      "zones": [
+       {
+        "id": "z0041",
+        "map": "5704e4dad2720bb55b8b4567",
+        "position": {
+         "x": 137,
+         "y": 0.0,
+         "z": 48
+        }
+       }
+      ],
+      "markerItem": "5991b51486f77447b112d44f"
+     },
+     {
+      "id": "o0042",
+      "description": "o0042",
+      "type": "shoot",
+      "count": 10,
+      "optional": false,
+      "maps": [
+       "5704e4dad2720bb55b8b4567",
+       "5704e5fad2720bc05b8b4567"
+      ],
+      "zones": [],
+      "targetNames": [
+       "Any"
+      ]
+     }
+    ],
+    "failConditions": []
+   },
+   "t0045": {
+    "id": "t0045",
+    "name": "t0045 name",
+    "trader": "skier",
+    "map": "5704e4dad2720bb55b8b4567",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/A_Familiar_Face...",
+    "objectives": [
+     {
+      "id": "o0044",
+      "description": "o0044",
+      "type": "extract",
+      "count": 1,
+      "optional": false,
+      "maps": [
+       "5704e4dad2720bb55b8b4567"
+      ],
+      "zones": [],
+      "exitName": "EXFIL_Train"
+     }
+    ],
+    "failConditions": []
+   },
+   "t0057": {
+    "id": "t0057",
+    "name": "t0057 name",
+    "trader": "skier",
+    "map": "5704e4dad2720bb55b8b4567",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Bullshit",
+    "objectives": [
+     {
+      "id": "o0047",
+      "description": "o0047",
+      "type": "plantItem",
+      "count": 1,
+      "optional": false,
+      "maps": [
+       "5704e4dad2720bb55b8b4567"
+      ],
+      "zones": [
+       {
+        "id": "z0048",
+        "map": "5704e4dad2720bb55b8b4567",
+        "position": {
+         "x": -62,
+         "y": 0.0,
+         "z": 133
+        }
+       }
+      ],
+      "items": [
+       "i0046"
+      ]
+     },
+     {
+      "id": "o0049",
+      "description": "o0049",
+      "type": "globalVariable",
+      "count": 1,
+      "optional": true,
+      "maps": [],
+      "zones": []
+     },
+     {
+      "id": "o0051",
+      "description": "o0051",
+      "type": "plantItem",
+      "count": 1,
+      "optional": false,
+      "maps": [
+       "5704e4dad2720bb55b8b4567"
+      ],
+      "zones": [
+       {
+        "id": "z0052",
+        "map": "5704e4dad2720bb55b8b4567",
+        "position": {
+         "x": -62,
+         "y": 0.0,
+         "z": 133
+        }
+       }
+      ],
+      "items": [
+       "i0050"
+      ]
+     },
+     {
+      "id": "o0054",
+      "description": "o0054",
+      "type": "plantItem",
+      "count": 1,
+      "optional": false,
+      "maps": [
+       "5704e4dad2720bb55b8b4567"
+      ],
+      "zones": [
+       {
+        "id": "z0055",
+        "map": "5704e4dad2720bb55b8b4567",
+        "position": {
+         "x": -62,
+         "y": 0.0,
+         "z": 133
+        }
+       }
+      ],
+      "items": [
+       "i0053"
+      ]
+     }
+    ],
+    "failConditions": [
+     {
+      "id": "f0056",
+      "type": "shoot",
+      "description": "",
+      "targetNames": [
+       "bossKnight",
+       "ExUsec",
+       "followerBigPipe",
+       "followerBirdEye"
+      ]
+     }
+    ]
+   },
+   "t0062": {
+    "id": "t0062",
+    "name": "t0062 name",
+    "trader": "skier",
+    "map": "5704e4dad2720bb55b8b4567",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Stimulating_Demand",
+    "objectives": [
+     {
+      "id": "o0058",
+      "description": "o0058",
+      "type": "shoot",
+      "count": 5,
+      "optional": false,
+      "maps": [
+       "5704e4dad2720bb55b8b4567"
+      ],
+      "zones": [],
+      "targetNames": [
+       "bossKnight",
+       "ExUsec",
+       "exUsecFree",
+       "followerBigPipe",
+       "followerBirdEye"
+      ]
+     },
+     {
+      "id": "o0060",
+      "description": "o0060",
+      "type": "findQuestItem",
+      "count": 1,
+      "optional": false,
+      "maps": [
+       "5704e4dad2720bb55b8b4567"
+      ],
+      "zones": [],
+      "possibleLocations": [
+       {
+        "map": "5704e4dad2720bb55b8b4567",
+        "positions": [
+         {
+          "x": -122,
+          "y": 0.0,
+          "z": 95
+         }
+        ]
+       }
+      ],
+      "questItem": "q0059"
+     },
+     {
+      "id": "o0061",
+      "description": "o0061",
+      "type": "giveQuestItem",
+      "count": 1,
+      "optional": false,
+      "maps": [],
+      "zones": []
+     }
+    ],
+    "failConditions": []
+   },
+   "t0069": {
+    "id": "t0069",
+    "name": "t0069 name",
+    "trader": "skier",
+    "map": "5704e4dad2720bb55b8b4567",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Top_Secret",
+    "objectives": [
+     {
+      "id": "o0064",
+      "description": "o0064",
+      "type": "visit",
+      "count": 1,
+      "optional": false,
+      "maps": [
+       "5704e4dad2720bb55b8b4567"
+      ],
+      "zones": [
+       {
+        "id": "z0065",
+        "map": "5704e4dad2720bb55b8b4567",
+        "position": {
+         "x": 353,
+         "y": 0.0,
+         "z": 548
+        }
+       }
+      ],
+      "requiredKeys": [
+       [
+        "i0063"
+       ]
+      ]
+     },
+     {
+      "id": "o0067",
+      "description": "o0067",
+      "type": "findQuestItem",
+      "count": 1,
+      "optional": false,
+      "maps": [
+       "5704e4dad2720bb55b8b4567"
+      ],
+      "zones": [],
+      "possibleLocations": [
+       {
+        "map": "5704e4dad2720bb55b8b4567",
+        "positions": [
+         {
+          "x": 353,
+          "y": 0.0,
+          "z": 546
+         }
+        ]
+       }
+      ],
+      "questItem": "q0066"
+     },
+     {
+      "id": "o0068",
+      "description": "o0068",
+      "type": "giveQuestItem",
+      "count": 1,
+      "optional": false,
+      "maps": [],
+      "zones": []
+     }
+    ],
+    "failConditions": []
+   },
+   "t0081": {
+    "id": "t0081",
+    "name": "t0081 name",
+    "trader": "therapist",
+    "map": "5704e4dad2720bb55b8b4567",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Invasive_Therapy",
+    "objectives": [
+     {
+      "id": "o0070",
+      "description": "o0070",
+      "type": "giveItem",
+      "count": 5,
+      "optional": false,
+      "maps": [],
+      "zones": []
+     },
+     {
+      "id": "o0071",
+      "description": "o0071",
+      "type": "findItem",
+      "count": 5,
+      "optional": true,
+      "maps": [],
+      "zones": []
+     },
+     {
+      "id": "o0073",
+      "description": "o0073",
+      "type": "plantItem",
+      "count": 1,
+      "optional": false,
+      "maps": [
+       "5704e4dad2720bb55b8b4567"
+      ],
+      "zones": [
+       {
+        "id": "z0074",
+        "map": "5704e4dad2720bb55b8b4567",
+        "position": {
+         "x": -121,
+         "y": 0.0,
+         "z": 80
+        }
+       }
+      ],
+      "items": [
+       "i0072"
+      ]
+     },
+     {
+      "id": "o0076",
+      "description": "o0076",
+      "type": "plantItem",
+      "count": 1,
+      "optional": false,
+      "maps": [
+       "5704e4dad2720bb55b8b4567"
+      ],
+      "zones": [
+       {
+        "id": "z0077",
+        "map": "5704e4dad2720bb55b8b4567",
+        "position": {
+         "x": -123,
+         "y": 0.0,
+         "z": 97
+        }
+       }
+      ],
+      "items": [
+       "i0075"
+      ]
+     },
+     {
+      "id": "o0079",
+      "description": "o0079",
+      "type": "plantItem",
+      "count": 1,
+      "optional": false,
+      "maps": [
+       "5704e4dad2720bb55b8b4567"
+      ],
+      "zones": [
+       {
+        "id": "z0080",
+        "map": "5704e4dad2720bb55b8b4567",
+        "position": {
+         "x": -80,
+         "y": 0.0,
+         "z": -88
+        }
+       }
+      ],
+      "items": [
+       "i0078"
+      ]
+     }
+    ],
+    "failConditions": []
+   },
+   "t0083": {
+    "id": "t0083",
+    "name": "t0083 name",
+    "trader": "peacekeeper",
+    "map": "5704e4dad2720bb55b8b4567",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Counteraction",
+    "objectives": [
+     {
+      "id": "o0082",
+      "description": "o0082",
+      "type": "shoot",
+      "count": 20,
+      "optional": false,
+      "maps": [
+       "5704e4dad2720bb55b8b4567",
+       "653e6760052c01c1c805532f",
+       "5704e5fad2720bc05b8b4567",
+       "5704e554d2720bac5b8b456e",
+       "5714dc692459777137212e12"
+      ],
+      "zones": [],
+      "targetNames": [
+       "pmcBEAR"
+      ]
+     }
+    ],
+    "failConditions": []
+   }
+  }
+ },
+ "tasks_en": {
+  "o0001": "Locate and mark the abandoned cargo with an MS2000 Marker on Customs",
+  "o0009": "Check the first possible cargo location",
+  "o0011": "Check the far cargo location",
+  "t0013 name": "Abandoned Cargo",
+  "o0015": "Locate and obtain the shipment documents on Customs",
+  "o0016": "Hand over the documents",
+  "t0017 name": "Shipment Tracking",
+  "o0019": "Locate and obtain the club ledger on Customs",
+  "o0020": "Hand over the ledger",
+  "t0021 name": "Private Club",
+  "o0023": "Stash the package at the drop point on Customs",
+  "t0025 name": "The Courier",
+  "o0026": "Locate and neutralize Reshala on Customs",
+  "o0027": "Hand over Reshala's Golden TT",
+  "t0028 name": "The Huntsman Path - Trophy",
+  "o0029": "Eliminate Rogues on Lighthouse",
+  "t0030 name": "The Huntsman Path - Outcasts",
+  "o0032": "Launch a yellow signal flare at the train station on Lighthouse",
+  "o0034": "Eliminate any target at the train station territory on Lighthouse",
+  "t0036 name": "The Huntsman Path - Administrator",
+  "o0037": "Eliminate any target at the Pinewood hotel on Streets of Tarkov",
+  "t0039 name": "The Huntsman Path - Administrator",
+  "o0040": "Locate and mark the TerraGroup cargo with an MS2000 Marker on Lighthouse",
+  "o0042": "Eliminate any target with an M203 grenade launcher on Lighthouse or Reserve",
+  "t0043 name": "Gifts from Tarkov",
+  "o0044": "Survive and extract from Lighthouse through the Armored Train",
+  "t0045 name": "A Familiar Face...",
+  "o0047": "Stash an AXMC sniper rifle in the trash bags at the chalet tennis court on Lighthouse",
+  "o0049": "You must not kill Rogues or The Goons on Lighthouse while the task is active",
+  "o0051": "Stash a Roler Submariner gold wrist watch in the trash bags at the chalet tennis court on Lighthouse",
+  "o0054": "Stash a Military flash drive in the trash bags at the chalet tennis court on Lighthouse",
+  "t0057 name": "Bullshit",
+  "o0058": "Eliminate Rogues or The Goons with 7.62x54R caliber weapons on Lighthouse",
+  "o0060": "Locate and obtain the cargo package at the Rogue chalets on Lighthouse",
+  "o0061": "Hand over the package",
+  "t0062 name": "Stimulating Demand",
+  "o0064": "Locate the radar station commandant's office on Lighthouse",
+  "o0067": "Locate and obtain the HDD with archived flight routes",
+  "o0068": "Hand over the drive",
+  "t0069 name": "Top Secret",
+  "o0070": "Hand over 5 found in raid P22 (Product 22) stimulant injectors",
+  "o0071": "Find 5 P22 (Product 22) stimulant injectors in raid",
+  "o0073": "Stash any Obdolbos cocktail injector in the med bay at the upper Rogue chalet on Lighthouse",
+  "o0076": "Stash any Obdolbos cocktail injector in the guest hall supplies at the upper Rogue chalet on Lighthouse",
+  "o0079": "Stash any Obdolbos cocktail injector in the ammo stockpile at the lower Rogue chalet on Lighthouse",
+  "t0081 name": "Invasive Therapy",
+  "o0082": "Eliminate BEAR PMC operatives on Lighthouse, Ground Zero, Reserve, Shoreline, or Streets of Tarkov",
+  "t0083 name": "Counteraction"
+ },
+ "maps": {
+  "maps": {
+   "56f40101d2720b2a4d8b45d6": {
+    "id": "56f40101d2720b2a4d8b45d6",
+    "name": "56f40101d2720b2a4d8b45d6 Name",
+    "normalizedName": "customs",
+    "extracts": [
+     {
+      "name": "EXFIL_Crossroads",
+      "faction": "pmc",
+      "position": {
+       "x": -336,
+       "y": 0.0,
+       "z": -86
+      }
+     },
+     {
+      "name": "EXFIL_RUAF Roadblock",
+      "faction": "pmc",
+      "position": {
+       "x": -10,
+       "y": 0.0,
+       "z": -138
+      }
+     },
+     {
+      "name": "EXFIL_ZB-1013",
+      "faction": "pmc",
+      "position": {
+       "x": 201,
+       "y": 0.0,
+       "z": -153
+      }
+     },
+     {
+      "name": "EXFIL_ZB-1011",
+      "faction": "pmc",
+      "position": {
+       "x": 622,
+       "y": 0.0,
+       "z": -126
+      }
+     },
+     {
+      "name": "EXFIL_Trailer Park",
+      "faction": "pmc",
+      "position": {
+       "x": -316,
+       "y": 0.0,
+       "z": -233
+      }
+     },
+     {
+      "name": "EXFIL_Dorms V-Ex",
+      "faction": "pmc",
+      "position": {
+       "x": 181,
+       "y": 0.0,
+       "z": 213
+      }
+     },
+     {
+      "name": "EXFIL_Old Gas Station",
+      "faction": "pmc",
+      "position": {
+       "x": 310,
+       "y": 0.0,
+       "z": -174
+      }
+     },
+     {
+      "name": "EXFIL_Smugglers' Boat",
+      "faction": "pmc",
+      "position": {
+       "x": -42,
+       "y": 0.0,
+       "z": 123
+      }
+     },
+     {
+      "name": "EXFIL_Railroad to Reserve",
+      "faction": "pmc",
+      "position": {
+       "x": 489,
+       "y": 0.0,
+       "z": 221
+      }
+     }
+    ]
+   },
+   "5704e4dad2720bb55b8b4567": {
+    "id": "5704e4dad2720bb55b8b4567",
+    "name": "5704e4dad2720bb55b8b4567 Name",
+    "normalizedName": "lighthouse",
+    "extracts": [
+     {
+      "name": "EXFIL_Armored Train",
+      "faction": "shared",
+      "position": {
+       "x": 6,
+       "y": 0.0,
+       "z": -869
+      }
+     },
+     {
+      "name": "EXFIL_Southern Road",
+      "faction": "pmc",
+      "position": {
+       "x": -296,
+       "y": 0.0,
+       "z": 421
+      }
+     },
+     {
+      "name": "EXFIL_Mountain Pass",
+      "faction": "pmc",
+      "position": {
+       "x": -189,
+       "y": 0.0,
+       "z": -64
+      }
+     },
+     {
+      "name": "EXFIL_Passage by the Lake",
+      "faction": "pmc",
+      "position": {
+       "x": -377,
+       "y": 0.0,
+       "z": -643
+      }
+     },
+     {
+      "name": "EXFIL_Northern Checkpoint",
+      "faction": "pmc",
+      "position": {
+       "x": 115,
+       "y": 0.0,
+       "z": -989
+      }
+     },
+     {
+      "name": "EXFIL_Path to Shoreline",
+      "faction": "pmc",
+      "position": {
+       "x": -364,
+       "y": 0.0,
+       "z": -121
+      }
+     }
+    ]
+   },
+   "5714dc692459777137212e12": {
+    "id": "5714dc692459777137212e12",
+    "name": "5714dc692459777137212e12 Name",
+    "normalizedName": "streets-of-tarkov",
+    "extracts": []
+   },
+   "5704e5fad2720bc05b8b4567": {
+    "id": "5704e5fad2720bc05b8b4567",
+    "name": "Reserve",
+    "normalizedName": "reserve",
+    "extracts": []
+   },
+   "5704e554d2720bac5b8b456e": {
+    "id": "5704e554d2720bac5b8b456e",
+    "name": "Shoreline",
+    "normalizedName": "shoreline",
+    "extracts": []
+   },
+   "653e6760052c01c1c805532f": {
+    "id": "653e6760052c01c1c805532f",
+    "name": "Ground Zero",
+    "normalizedName": "ground-zero",
+    "extracts": []
+   }
+  },
+  "mobs": {
+   "bossKnight": {
+    "id": "bossKnight",
+    "name": "bossKnight"
+   },
+   "bossBully": {
+    "id": "bossBully",
+    "name": "bossBully"
+   }
+  }
+ },
+ "maps_en": {
+  "56f40101d2720b2a4d8b45d6 Name": "Customs",
+  "5704e4dad2720bb55b8b4567 Name": "Lighthouse",
+  "5714dc692459777137212e12 Name": "Streets of Tarkov",
+  "bossKnight": "Knight",
+  "bossBully": "Reshala",
+  "EXFIL_Crossroads": "Crossroads",
+  "EXFIL_RUAF Roadblock": "RUAF Roadblock",
+  "EXFIL_ZB-1013": "ZB-1013",
+  "EXFIL_ZB-1011": "ZB-1011",
+  "EXFIL_Trailer Park": "Trailer Park",
+  "EXFIL_Dorms V-Ex": "Dorms V-Ex",
+  "EXFIL_Old Gas Station": "Old Gas Station",
+  "EXFIL_Smugglers' Boat": "Smugglers' Boat",
+  "EXFIL_Railroad to Reserve": "Railroad to Reserve",
+  "EXFIL_Armored Train": "Armored Train",
+  "EXFIL_Southern Road": "Southern Road",
+  "EXFIL_Mountain Pass": "Mountain Pass",
+  "EXFIL_Passage by the Lake": "Passage by the Lake",
+  "EXFIL_Northern Checkpoint": "Northern Checkpoint",
+  "EXFIL_Path to Shoreline": "Path to Shoreline"
+ },
+ "items_en": {
+  "5991b51486f77447b112d44f Name": "MS2000 Marker",
+  "i0022 Name": "Courier package",
+  "i0031 Name": "Signal pistol flare (yellow)",
+  "i0046 Name": "Accuracy International AXMC .338 LM bolt-action sniper rifle",
+  "i0050 Name": "Roler Submariner gold wrist watch",
+  "i0053 Name": "Military flash drive",
+  "i0063 Name": "Radar station commandant room key",
+  "i0072 Name": "Obdolbos cocktail injector",
+  "i0075 Name": "Obdolbos cocktail injector",
+  "i0078 Name": "Obdolbos cocktail injector"
+ },
+ "traders": {
+  "prapor": {
+   "id": "prapor",
+   "name": "prapor Nickname"
+  },
+  "skier": {
+   "id": "skier",
+   "name": "skier Nickname"
+  },
+  "jaeger": {
+   "id": "jaeger",
+   "name": "jaeger Nickname"
+  },
+  "peacekeeper": {
+   "id": "peacekeeper",
+   "name": "peacekeeper Nickname"
+  },
+  "therapist": {
+   "id": "therapist",
+   "name": "therapist Nickname"
+  }
+ },
+ "traders_en": {
+  "prapor Nickname": "Prapor",
+  "skier Nickname": "Skier",
+  "jaeger Nickname": "Jaeger",
+  "peacekeeper Nickname": "Peacekeeper",
+  "therapist Nickname": "Therapist"
+ }
+}
